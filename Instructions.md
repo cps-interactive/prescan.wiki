@@ -6,7 +6,7 @@ As of the writing, this:
 
 The setup involves changing settings in the Prescan GUI and editing the Simulink model.  
   
-**NOTE:** This will only work for a car models which can use 3D dynamics. I know the BMW X5 can use this, and there are many others, but I don't have a list.
+**NOTE:** This will only work for car models which can use 3D dynamics. I know the BMW X5 can use this, and there are many others, but I don't have a list.
 ## Prescan settings
 1. Open a Prescan scenario
 2. Decide which car model (Actor) will be attached to the simulator -- note its name
