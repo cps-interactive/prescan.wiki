@@ -1,4 +1,3 @@
-# Connecting Prescan and the 401CR
 As of the writing, this:
 1. "Attaches" the simulator to one Prescan car model
 2. Allows the Prescan car to respond to user input through the steering wheel, brake and throttle
