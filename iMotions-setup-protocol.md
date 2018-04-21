@@ -1,0 +1,1 @@
+This is the instruction of how to set up cameras and other devices for iMotions
