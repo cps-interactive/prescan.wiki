@@ -1,4 +1,4 @@
-## Part 1: set up for the Environmental Camera and Facial Camera for iMotions:
+## Part 1: Set up for the Environmental Camera and Facial Camera for iMotions:
 
 ### Materials:
 1. GoPro Session 5
@@ -19,7 +19,7 @@ The lid which covers the port for the microHDMI prevents the camera from being  
 1. Turn the camera on; the laptop should recognise the GoPro as a WebCam.   
 1. Mount the camera onto the light bar on the corner table, like so:  
 ![Mount](https://github.com/cps-interactive/prescan/blob/master/Pictures%20for%20Wiki/Mount%20Cameras%20-GoPro/3%20Mount%20the%20environmental%20camera.PNG?raw=true)
-## Part 2 Set up for Video on Imotions and Prescan Recording  
+## Part 2: Set up for Video on Imotions and Prescan Recording  
 1. Once the you have set up the above, open iMotions. Create a Study and fill out the respective fields.   
 1. Next, click on Preference and go to Global Settings   
 ![Global Setting](https://github.com/cps-interactive/prescan/blob/master/Pictures%20for%20Wiki/Mount%20Cameras%20-GoPro/4%20Global%20setting.PNG?raw=true)  
